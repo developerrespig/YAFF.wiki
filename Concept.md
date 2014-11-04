@@ -10,4 +10,8 @@ Implements the methods which should fetch information from FHEM via the provided
 
 **Get Temperature Values from FHEM in specific timerange**
 
+Parameters:
 get log_datenbank - webchart 2014-11-04_00:00:00 2014-11-05_00:00:00 WetterDresden timerange TIMESTAMP temp_c
+
+URL:
+141.56.131.26:8083/fhem?cmd=get log_datenbank - webchart 2014-11-04_00:00:00 2014-11-05_00:00:00 WetterDresden timerange TIMESTAMP temp_c&XHR=1
