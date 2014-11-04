@@ -14,4 +14,4 @@ Parameters:
 get log_datenbank - webchart 2014-11-04_00:00:00 2014-11-05_00:00:00 WetterDresden timerange TIMESTAMP temp_c
 
 URL:
-141.56.131.26:8083/fhem?cmd=get log_datenbank - webchart 2014-11-04_00:00:00 2014-11-05_00:00:00 WetterDresden timerange TIMESTAMP temp_c&XHR=1
+HOST:8083/fhem?cmd=get log_datenbank - webchart 2014-11-04_00:00:00 2014-11-05_00:00:00 WetterDresden timerange TIMESTAMP temp_c&XHR=1
