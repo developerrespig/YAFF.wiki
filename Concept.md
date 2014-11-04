@@ -9,4 +9,5 @@ Implements the methods which should fetch information from FHEM via the provided
 **Examples**
 
 **Get Temperature Values from FHEM in specific timerange**
+
 get log_datenbank - webchart 2014-11-04_00:00:00 2014-11-05_00:00:00 WetterDresden timerange TIMESTAMP temp_c
